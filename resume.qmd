@@ -1,8 +1,8 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Marek Stone's CV
 ---
-# Isaac Newton
+# Marek Stone
 Physicist, Mathematician, Cambridge professor.
 
 <div id="webaddress">
